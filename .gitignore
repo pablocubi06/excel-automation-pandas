@@ -1,0 +1,13 @@
+# Entornos virtuales
+venv/
+ENV/
+.venv/
+
+# Archivos de datos generados (Excels)
+*.xlsx
+*.csv
+
+# Archivos temporales de Python y VS Code
+__pycache__/
+.vscode/
+*.pyc
